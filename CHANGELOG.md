@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-10
+
+### Changed
+- Renamed package from `device_wrapper` to `device_wrapper_preview`.
+- Replaced top and bottom toolbars with a collapsible right-side **Preview Controls** sidebar.
+- Always uses the photo-realistic PNG frame for iPhone portrait previews.
+- Home indicator is now hidden by default (`initialShowHomeIndicator: false`).
+- Removed square grid pattern background for a cleaner preview canvas.
+
+### Added
+- **25+ Device Presets**: iPhone 17/16 series, Galaxy S26/S25 series, Google Pixel 10/9a series, and Foldables (Galaxy Z Fold 6, Galaxy Z Flip 6, Pixel 9 Pro Fold).
+- **One-Click PNG Screenshot Download**: Downloads PNG screenshots directly in browser (web) or to `Downloads` (desktop).
+- **Highly Configurable `DeviceWrapper` API**: Added `showOptions`, `showSidebar`, `initialSidebarOpen`, `availableDevices`, per-option `show*` toggles, `initialShow*` overrides, `enableKeyboardShortcuts`, `onThemeChanged`, and `onOrientationChanged`.
+
 ## [1.2.2] - 2026-08-26
 
 ### Added

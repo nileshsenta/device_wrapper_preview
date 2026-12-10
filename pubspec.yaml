@@ -1,6 +1,6 @@
 name: device_wrapper_preview
 description: Wrap Flutter pages with realistic device frames (iPhone, Galaxy, Pixel, Foldables, iPad, MacBook, Surface, Apple Watch) for web/desktop preview with themes and screenshots.
-version: 1.2.2
+version: 2.0.0
 homepage: https://github.com/nileshsenta/device_wrapper_preview
 repository: https://github.com/nileshsenta/device_wrapper_preview
 issue_tracker: https://github.com/nileshsenta/device_wrapper_preview/issues

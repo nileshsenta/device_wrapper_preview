@@ -32,7 +32,7 @@ Add `device_wrapper_preview` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  device_wrapper_preview: ^1.2.2
+  device_wrapper_preview: ^2.0.0
 ```
 
 Then run:
