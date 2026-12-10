@@ -1,9 +1,12 @@
 # Device Wrapper Preview
 
 [![pub package](https://img.shields.io/pub/v/device_wrapper_preview.svg)](https://pub.dev/packages/device_wrapper_preview)
+[![Live Preview](https://img.shields.io/badge/Live%20Preview-GitHub%20Pages-blue?logo=github)](https://nileshsenta.github.io/device_wrapper_preview/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A Flutter package to wrap pages with realistic device frames (iPhone, Samsung Galaxy, Google Pixel, Foldables, iPad, Galaxy Tab, MacBook, Surface, and Apple Watch) for web and desktop preview. Features a collapsible right-side **Preview Controls** panel, realistic iPhone PNG frames, auto-scaling, status bar, notch/camera & home indicator toggles, orientation rotation, light/dark themes, instant PNG screenshot downloads, and keyboard shortcuts.
+
+🔗 **Live Preview:** [https://nileshsenta.github.io/device_wrapper_preview/](https://nileshsenta.github.io/device_wrapper_preview/)
 
 ## Features
 
