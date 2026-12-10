@@ -1,0 +1,20 @@
+name: device_wrapper_preview_example
+description: Example app demonstrating the device_wrapper_preview package.
+publish_to: none
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  device_wrapper_preview:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
