@@ -458,6 +458,7 @@ class _DeviceWrapperState extends State<DeviceWrapper>
 
   Future<void> _takeScreenshot() async {
     try {
+      final dpr = View.of(context).devicePixelRatio;
       // Ensure the current frame is fully drawn before capturing
       await SchedulerBinding.instance.endOfFrame;
 
@@ -466,7 +467,7 @@ class _DeviceWrapperState extends State<DeviceWrapper>
       if (boundary == null) return;
 
       final image = await boundary.toImage(
-        pixelRatio: ui.window.devicePixelRatio * 2.0,
+        pixelRatio: dpr * 2.0,
       );
       widget.onScreenshot?.call(image);
 
@@ -853,6 +854,13 @@ class _DeviceWrapperState extends State<DeviceWrapper>
                   children: [
                     Container(color: config.backgroundColor, child: widget.child),
                     if (_showStatusBar) _buildStatusBar(config, false),
+                    if (config.showHomeIndicator)
+                      Positioned(
+                        bottom: 8,
+                        left: 0,
+                        right: 0,
+                        child: _buildHomeIndicator(config),
+                      ),
                   ],
                 ),
               ),
@@ -945,6 +953,14 @@ class _DeviceWrapperState extends State<DeviceWrapper>
                     ),
                     // Status bar overlay
                     if (_showStatusBar) _buildStatusBar(config, isLandscape),
+                    // Home indicator overlay
+                    if (config.showHomeIndicator)
+                      Positioned(
+                        bottom: 8,
+                        left: 0,
+                        right: 0,
+                        child: _buildHomeIndicator(config),
+                      ),
                   ],
                 ),
               ),
